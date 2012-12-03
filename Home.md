@@ -1,3 +1,3 @@
 Welcome to the pytomation wiki!
 
-* [Project Todo](ToDo)
+* [Project Todo](wiki/ToDo)
