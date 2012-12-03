@@ -1,10 +1,28 @@
-
 {|
 !Priority
 !Task
 !Resource
 |-
-|1
+|2 
+|Add name attribute to objects
+|Jason
+|5
 |Clean up debugging on state / interfaces
 |Jason
+|-
+|10
+|Verify / Document Use Cases for Device Behavior
+|Jason
+|-
+|20
+|xAP/xPL Driver
+|
+|-
+|30
+|Insteon Retransmit Problem
+|
+|-
+|40
+|Insteon v2
+|
 |}
