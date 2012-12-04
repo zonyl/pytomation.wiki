@@ -4,10 +4,6 @@ Back [[|Home]]
 !Task
 !Resource
 |-
-|2 
-|Add name attribute to objects
-|Jason
-|-
 |5
 |Clean up debugging on state / interfaces
 |Jason
@@ -17,7 +13,7 @@ Back [[|Home]]
 |Jason
 |-
 |20
-|xAP/xPL Driver
+|xPL Driver
 |
 |-
 |30
