@@ -1,6 +1,6 @@
 Welcome to the Pytomation wiki!
 
-* [Getting Started]Test
+* [Getting Started](we)
 
 
 * [Project Todo](wiki/ToDo)
