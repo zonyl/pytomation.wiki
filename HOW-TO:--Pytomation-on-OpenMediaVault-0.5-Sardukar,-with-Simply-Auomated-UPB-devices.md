@@ -5,7 +5,7 @@ This how to describes how to setup and run pytomation on OpenMediaVault 0.5.x(sa
 
 ## HARDWARE
 For my setup I am using the following hardware
-* HP Microserver n40L - small AMD64 based server.  It is configured as a NAS, however all pytomation and related stuff is done straight on the system disk, so storage options should not matter
+* HP Microserver n54L - small AMD64 based server.  It is configured as a NAS, however all pytomation and related stuff is done straight on the system disk, so storage options should not matter
 * [Trendnet](http://trendnet.com/products/proddetail.asp?prod=150_TU-S9&cat=49) tu-s9 usb to serial adapter
 * Simply Automated RS-232 PIM module
 * A whole lot of US-11 and US-2 Simply Auomated dimmer/light modules
