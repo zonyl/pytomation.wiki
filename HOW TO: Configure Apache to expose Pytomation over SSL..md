@@ -13,7 +13,7 @@ Either as part of your SSL host or vhost add configuration similar to your setup
                                                
 `ProxyPassReverse /pytomationweb/ http://localhost:8080/`
 
-If you are using an older version you may need to expose the following:
+If you are using an older version you may need to also expose the following:
 
 `ProxyPass /api/  http://localhost:8080/api/`   
                                                
